@@ -1,4 +1,4 @@
-Collections
+**Collections**
 * users
 * products
 * dailyStocks
@@ -8,7 +8,7 @@ Collections
 * id
 * username
 * password
-* shopProfiles - []
+* shopCodes - []
 * createdat
 * updatedat
 
@@ -18,7 +18,7 @@ Collections
 * name
 * packaging
 * type 
-* shopProfile
+* shopCode
 * createdat
 * updatedat
 ****
