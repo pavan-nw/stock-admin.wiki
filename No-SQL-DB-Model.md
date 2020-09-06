@@ -32,7 +32,7 @@ Collections
 * createdat
 * updatedat
 
-**shopProfile** (temp)
+**shopProfile**
 * id
 * code
 * name
