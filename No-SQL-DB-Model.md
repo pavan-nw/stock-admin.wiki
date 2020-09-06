@@ -21,7 +21,7 @@
 * shopCode
 * createdat
 * updatedat
-****
+
 **dailyStocks**
 * id
 * product
