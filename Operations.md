@@ -10,13 +10,13 @@
 1. Shop profile update (other than id and code)
 2. User update 
 3. Product update - rare
-> a.Daily stock update
+   * Daily stock update
 4. Daily stock update
 
 **Delete**
 1. User deletion
 2. Product deletion (soft delete) - rare
-> a. Daily stock deletion (soft delete)
+   * Daily stock deletion (soft delete)
 3. Daily stock deletion
 
 OPEN QUESTIONS
