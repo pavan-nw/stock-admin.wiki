@@ -1,10 +1,12 @@
-**Collections**
+## Collections
 * users
+* productType
+* packaging
 * products
 * dailyStocks
 * shopProfile
 
-**users**
+### users
 * id
 * username
 * password
@@ -12,31 +14,38 @@
 * createdat
 * updatedat
 
-**products**
+### prodctType
+* id
+* name
+
+### packaging
+* id
+* unit
+
+### products
 * id
 * code (temp)
 * name
-* packaging
-* type 
+* packaging (embed)
+* prodctType (embed)
 * shopCode
 * createdat
 * updatedat
 
-**dailyStocks**
+### dailyStocks
 * id
 * product
 * qtyIn
 * qtyOut
 * date
 * totalQty
-* createdat
-* updatedat
+* createdate
+* updatedate
 
-**shopProfile**
+### shopProfile
 * id
 * code
 * name
 * location
-* createdat
-* updatedat
-
+* createdate
+* updatedate
