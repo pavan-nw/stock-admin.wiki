@@ -13,13 +13,17 @@ POST  /login
 
 Content-type: application/json
 
+
+
 Request body
-	{	
-	"type":"login"
-	"username":"",
-	"password":"",
-	"shopeCode":"" 
-	}
+```	
+{	
+   "type":"login"
+   "username":"",
+   "password":"",
+   "shopeCode":"" 
+}
+```
 
 Response Body
         {
