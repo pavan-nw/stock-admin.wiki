@@ -1,7 +1,10 @@
 ## API Documentation
-### Domain: <domain>
-### BaseURL: /api/v1
-API URL= <Domain>+BaseURL + API Endpoint
+
+**Domain**: < domain > 
+
+**BaseURL**: /api/v1
+
+**API URL**= < Domain >+BaseURL + API Endpoint
 
 ### 1. User Login
  
