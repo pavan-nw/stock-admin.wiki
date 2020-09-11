@@ -4,7 +4,7 @@
 
 **BaseURL**: /api/v1
 
-**API URL**= < Domain >+BaseURL + API Endpoint
+**API URL**= < Domain > + BaseURL + API Endpoint
 
 ### 1. User Login
  
@@ -26,23 +26,25 @@ Request body
 ```
 
 Response Body
-        {
+```
+{
 	"type":"login",
 	"id": 2,
 	"message": "Welcome to Dashboard"/ "Login Successul",
 	"token":"<value>" // Do we need this??
-        }
-
-
-
+}
+```
+        
 Error Cases
 Http Code: 401
 Response
+```
        {
 	"type":"error",
 	"id": 2001,
 	"message": "Incorrect username or password"
        }
+```
 
 ### 2. Get user details
 
@@ -51,22 +53,26 @@ GET
 Content-type: application/json
 Http-Code: 200 OK
 Response Body
+```
        {
 	"type":"userDetails",
 	"id": 2,
 	"Email":"EmailId",
 	"ShopCode": "" 
        }
+```
 
 Error Cases
 Http Code: 401
 Error Response
+```
 {
 	"type":"error",
 	"id": 3001,
 	"message": "User Doesn't exist"
 	
 }
+```
 
 ### 4. Add Product to inventory. 
 //Should we provide a list?
@@ -76,6 +82,7 @@ POST
 Content-type: application/json
 
 RequestBody
+```
 {
 	"type":"product",
 	"product":{
@@ -92,11 +99,12 @@ RequestBody
 			}
 	}
 }
+```
 
 
 Http response code: 201
 Response Body
-
+```
 {
 	"type":"product",
 	"message": "Adding product to inventory is successful", // This message can be given by UI instead from the REST. So that we can resuse this
@@ -114,18 +122,19 @@ Response Body
 			}
 	}
 }
-
+```
 
 Error Code
   a. When product already exists
   Http error code: 409, conflict
   Error response:
+```
   {
 	"type":"error",
 	"id": 3001,
 	"message": "Product already exists in the inventory" // We can provide provision to update the product in this case	
  }
-
+```
 
 ### 5. Get all products 
 Endpoint: /products/
@@ -137,6 +146,7 @@ Content-type: application/json
 Http response code: 200 OK
 
 Response Body
+```
 {
 	"type": "products",
 	list: [
@@ -164,6 +174,7 @@ Response Body
 	]
 	
 }
+```
 
 Error Cases.
 Http Code: 404
@@ -206,7 +217,7 @@ Endpoint: /products/<productId>
 PUT   
 Content-type: application/json
 Http response code: 200 OK
-
+```
 {
 	"type":"product",
 	"product":{
@@ -222,9 +233,9 @@ Http response code: 200 OK
 				}
 		}
 }
-
+```
 Response:
-
+```
 {
 	"type":"product",
 	"product":{
@@ -241,23 +252,24 @@ Response:
 				}
 		}
 	}
-
+```
 Http Code: 404
 Error Response
+```
 {
 	"type":"error",
 	"id": 3001,
 	"message": "product Doesn't exist"
 	
 }
-
+```
 
 ### 8. Delete product
 Endpoint: /products/<productId>
 PUT   
 Content-type: application/json
 Http response code: 200 OK
-
+```
 {
 	"type":"product",
 	"product":{
@@ -273,16 +285,18 @@ Http response code: 200 OK
 				}
 		}
 }
-
+```
 Response:
 Http Code: 200 OK.
 
 Error Cases
 Http Code: 404
 Error Response
+```
 {
 	"type":"error",
 	"id": 3001,
 	"message": "product Doesn't exist"
 	
 }
+```
