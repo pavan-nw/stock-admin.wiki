@@ -179,20 +179,21 @@ Response Body
 Error Cases.
 Http Code: 404
 Error Response
+```
 {
 	"type":"error",
 	"id": 3001,
 	"message": "product Doesn't exist"
 	
 }
-
+```
 
 ### 6. Get product details
 Endpoint: /products/<productId>
 GET   
 Content-type: application/json
 Http response code: 200 OK
-
+```
 {
 	"type":"product",
 	"product":{
@@ -209,7 +210,7 @@ Http response code: 200 OK
 				}
 		}
 	}
-
+```
 
 ### 7. Update product
 
