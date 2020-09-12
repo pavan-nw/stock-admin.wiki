@@ -266,26 +266,12 @@ Error Response
 ```
 
 ### 8. Delete product
-Endpoint: /products/<productId>
-PUT   
+Endpoint: /products/< productId >
+DELETE   
 Content-type: application/json
 Http response code: 200 OK
 ```
-{
-	"type":"product",
-	"product":{
-				"type","product",
-				"name":"productName",
-				"packaging": {
-				 "id": id,
-				 "unit": "unit"
-				},
-				"productType":{
-				"id":id,
-				"type"/"name":"productName"
-				}
-		}
-}
+
 ```
 Response:
 Http Code: 200 OK.
