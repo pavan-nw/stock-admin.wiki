@@ -1,102 +1,111 @@
 ## API Documentation
 
-**Domain**: < domain > 
+**Domain**: <host-name> 
 
-**BaseURL**: /api/v1
+**BaseURL**: `/api/v1`
 
-**API URL**= < Domain > + BaseURL + API Endpoint
-
-### 1. User Login
- 
-Endpoint: /login  
-POST  /login 
+**API URL** = <host-name> + BaseURL + API Endpoint
 
 Content-type: application/json
 
-
+### 1. User Login
+ 
+Endpoint: `/login` 
+HTTP Method:  `POST` 
 
 Request body
 ```	
 {	
-   "type":"login"
-   "username":"",
-   "password":"",
-   "shopeCode":"" 
+   "type": "login"
+   "username": "",
+   "password": "",
+   "shopeCode": "" 
 }
 ```
 
+HTTP Code: 200
 Response Body
 ```
 {
-	"type":"login",
-	"id": 2,
-	"message": "Welcome to Dashboard"/ "Login Successul",
-	"token":"<value>" // Do we need this??
+	"type": "login",
+        "status": "Success"
+	"token": "<value>"
 }
 ```
         
-Error Cases
-Http Code: 401
+**Error Cases**
+HTTP Code: 401
 Response
 ```
        {
-	"type":"error",
-	"id": 2001,
-	"message": "Incorrect username or password"
+	"type": "error",
+        "status": "Failure"
+	"payload": {                   // This JSON is exact same thing as Error JAVA Entity, this simplifies our code
+              "errorCode": 401
+              "errorMessage": "User is not authorized to access this resource"
+            }
        }
 ```
 
 ### 2. Get user details
 
-Endpoint: /users/<userId>  
-GET   
-Content-type: application/json
-Http-Code: 200 OK
+Endpoint: `/users/<userId>`  
+HTTP Method: GET   
+HTTP Code: 200
+
 Response Body
 ```
        {
-	"type":"userDetails",
-	"id": 2,
-	"Email":"EmailId",
-	"ShopCode": "" 
+	"type": "user",
+	"status": "Success",
+	"payload" : {         // This JSON is exact same thing as User JAVA Entity, this simplifies our code
+               "id": 2,
+	       "username": "user1",
+	       "shopCodes": [],
+               "createdat": "",
+               "updatedat": ""
        }
+}
 ```
 
-Error Cases
-Http Code: 401
+**Error Cases**
+Http Code: 404
 Error Response
 ```
 {
 	"type":"error",
-	"id": 3001,
-	"message": "User Doesn't exist"
+        "status":404
+	"payload": {
+	      "errorCode": 404
+              "errorMessage": "User dose not exist"
+        }
 	
 }
 ```
 
 ### 4. Add Product to inventory. 
-//Should we provide a list?
 
 Endpoint: /products
-POST   
-Content-type: application/json
+HTTP Method: POST   
+HTTP Code: 201
 
 RequestBody
 ```
 {
 	"type":"product",
 	"product":{
-			"type","product",
-			"id", "productId",
-			"name":"productName",
-			"packaging": {
-			 "id": id,
-			 "unit": "unit"
-			},
-			"productType":{
-			"id":id,
-			"type"/"name":"productName"
-			}
+		    "id" : 1,
+        "code": "",
+        "name": "",
+        "packaging": {
+          
+        },
+        "productType": {
+          
+        },
+        "shopCode": "",
+        "createdat": "",
+        "updatedat": ""
 	}
 }
 ```
