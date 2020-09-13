@@ -14,7 +14,7 @@
 * createdat
 * updatedat
 
-### prodctType
+### productType
 * id
 * name
 
