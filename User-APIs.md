@@ -1,4 +1,6 @@
 ### API for Users and Login
+
+**Login**
  
 Endpoint: `/login`
  
@@ -41,7 +43,7 @@ Response
        }
 ```
 
-### 2. Get user details
+**Get User**
 
 Endpoint: `/users/<userId>`  
 
