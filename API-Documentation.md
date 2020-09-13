@@ -13,7 +13,8 @@ Content-type: application/json
 * [Product APIs](https://github.com/pavan-nw/stock-admin/wiki/Product-APIs)
 
 
-***Generic Response Template*
+**Generic Response Template**
+
 ```
 {
 	"type": "type of object",
