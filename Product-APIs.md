@@ -1,5 +1,7 @@
 ### APIs for Products 
 
+**Create Product**
+
 Endpoint: `/products`
 
 HTTP Method: POST   
@@ -63,7 +65,7 @@ Error Response
 }
 ```
 
-### 5. Get all products 
+**Get Product**
 
 Endpoint: `/products/`
 
@@ -102,7 +104,8 @@ Response Body
 ```
 **There will be no error case for this API, only generic 500 internal server error can occur**
 
-### 6. Get product details
+**Get all Products**
+
 Endpoint: `/products/<productId>`
 
 HTTP Method: GET   
@@ -132,7 +135,7 @@ HTTP Code: 200
 
 
 
-### 7. Update product
+**Update Product**
 
 Endpoint: `/products/<productId>`
 
@@ -196,7 +199,7 @@ Error Response
 }
 ```
 
-### 8. Delete product
+**Delete Product**
 
 Endpoint: `/products/<productId>`
 
