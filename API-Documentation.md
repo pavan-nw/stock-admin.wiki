@@ -97,15 +97,11 @@ Endpoint: `/products`
 
 HTTP Method: POST   
 
-HTTP Code: 201
-
 RequestBody
 ```
 {
 	"type":"product",
-	"product":{
-		   "id" : 1,
-                   "code": "",
+	"product" : {
                    "name": "",
                    "packaging": {
           
@@ -114,8 +110,6 @@ RequestBody
           
                     },
                    "shopCode": "",
-                   "createdat": "",
-                   "updatedat": ""
 	}
 }
 ```
