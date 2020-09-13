@@ -1,0 +1,244 @@
+### APIs for Products 
+
+Endpoint: `/products`
+
+HTTP Method: POST   
+
+RequestBody
+```
+{
+	"type":"product",
+	"product" : {
+                   "name": "",
+                   "packaging": {
+          
+                    },
+                   "productType": {
+          
+                    },
+                   "shopCode": "",
+	}
+}
+```
+
+
+HTTP code: 201
+
+Response Body
+```
+{
+	"type": "product",
+        "status": "Success",
+	"payload": {           // Product JSON Entity
+		   "id" : 1,
+                   "code": "",
+                   "name": "",
+                   "packaging": {   // Package JSON Entity
+          
+                    },
+                   "productType": {   // Product Type JSON Entity
+          
+                    },
+                   "shopCode": "",
+                   "createdat": "",
+                   "updatedat": ""
+	}
+}
+```
+
+**Error Cases**
+
+Http Code: 409 (When product already exists)
+
+Error Response
+```
+{
+	"type": "error",
+        "status": "Failure"
+	"payload": {
+	      "errorCode": 409
+              "errorMessage": "Product already exists in the inventory"
+        }
+	
+}
+```
+
+### 5. Get all products 
+
+Endpoint: `/products/`
+
+HTTP Method: GET   
+
+HTTP Code: 200
+
+Response Body
+```
+{
+	"type": "products",
+        "status": "Success"
+	"payload": [
+		{           // Product JSON Entity
+		   "id" : 1,
+                   "code": "",
+                   "name": "",
+                   "packaging": {   // Package JSON Entity
+          
+                    },
+                   "productType": {   // Product Type JSON Entity
+          
+                    },
+                   "shopCode": "",
+                   "createdat": "",
+                   "updatedat": ""
+	         }
+		 {},
+		 {},
+		{}
+	]
+        "page" : 1,   // Paging information, this might not be required as of now
+        "size" : 10,
+        "lastPage" : true
+}
+```
+**There will be no error case for this API, only generic 500 internal server error can occur**
+
+### 6. Get product details
+Endpoint: `/products/<productId>`
+
+HTTP Method: GET   
+
+HTTP Code: 200
+
+```
+{
+	"type": "product",
+        "status" : "Success"
+	"payload": {
+		   "id" : 1,
+                   "code": "",
+                   "name": "",
+                   "packaging": {
+          
+                    },
+                   "productType": {
+          
+                    },
+                   "shopCode": "",
+                   "createdat": "",
+                   "updatedat": ""
+	}
+}
+```
+
+
+
+### 7. Update product
+
+Endpoint: `/products/<productId>`
+
+HTTP Method: GET   
+
+HTTP Code: 200
+
+```
+{
+	"type":"product",
+	"product": {
+                   "name": "",
+                   "packaging": {
+          
+                    },
+                   "productType": {
+          
+                    },
+	}
+}
+```
+
+
+Response Body:
+
+```
+{
+	"type":"product",
+        "status": "Success"
+	"payload":{
+		   "id" : 1,
+                   "code": "",
+                   "name": "",
+                   "packaging": {
+          
+                    },
+                   "productType": {
+          
+                    },
+                   "shopCode": "",
+                   "createdat": "",
+                   "updatedat": ""
+	    }
+	}
+```
+
+**Error Cases**
+
+Http Code: 404
+
+Error Response
+```
+{
+	"type": "error",
+        "status": "Failure"
+	"payload": {
+	      "errorCode": 404
+              "errorMessage": "product dose not exist"
+        }
+	
+}
+```
+
+### 8. Delete product
+
+Endpoint: `/products/<productId>`
+
+HTTP Method: GET   
+
+HTTP Code: 200
+
+Response:
+```
+{
+	"type":"product",
+        "status": "Success"
+	"payload":{
+		   "id" : 1,
+                   "code": "",
+                   "name": "",
+                   "packaging": {
+          
+                    },
+                   "productType": {
+          
+                    },
+                   "shopCode": "",
+                   "createdat": "",
+                   "updatedat": ""
+	    }
+	}
+```
+
+**Error Cases**
+
+Http Code: 404
+
+Error Response
+```
+{
+	"type": "error",
+        "status": "Failure"
+	"payload": {
+	      "errorCode": 404
+              "errorMessage": "product dose not exist"
+        }
+	
+}
+```
