@@ -139,7 +139,7 @@ HTTP Code: 200
 
 Endpoint: `/products/<productId>`
 
-HTTP Method: GET   
+HTTP Method: PUT   
 
 HTTP Code: 200
 
@@ -203,7 +203,7 @@ Error Response
 
 Endpoint: `/products/<productId>`
 
-HTTP Method: GET   
+HTTP Method: DELETE   
 
 HTTP Code: 200
 
