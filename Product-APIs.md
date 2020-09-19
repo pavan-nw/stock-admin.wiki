@@ -143,16 +143,15 @@ HTTP Code: 200
 
 ```
 
-//Which all fields should be allowed to edit?
 {
-	"type":"product",
+	"type":"product", //Non Editable
 	"product" : {
-                   "name": "",
-                   "packaging": "",
+                   "name": "", // Editable
+                   "packaging": "", // Editable
                    "productType": {
           
-                    },
-                   "shopCode": "",
+                    }, //Non Editable
+                   "shopCode": "", //Non Editable
 	}
 }
 ```
