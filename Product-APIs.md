@@ -33,12 +33,9 @@ Response Body
 		   "id" : 1,
                    "code": "",
                    "name": "",
-                   "packaging": {   // Package JSON Entity
-          
-                    },
-                   "productType": {   // Product Type JSON Entity
-          
-                    },
+                   "packaging": "",
+                   "productType": { // Product Type JSON Entity
+                                  },
                    "shopCode": "",
                    "createdat": "",
                    "updatedat": ""
@@ -81,9 +78,7 @@ Response Body
 		   "id" : 1,
                    "code": "",
                    "name": "",
-                   "packaging": {   // Package JSON Entity
-          
-                    },
+                   "packaging": "",
                    "productType": {   // Product Type JSON Entity
           
                     },
@@ -101,6 +96,46 @@ Response Body
 }
 ```
 **There will be no error case for this API, only generic 500 internal server error can occur**
+
+
+**Get All Products of A Shop**
+
+Endpoint: `/products/{ShopId}`
+
+HTTP Method: GET   
+
+HTTP Code: 200
+
+Response Body
+```
+{
+	"type": "products",
+        "status": "Success"
+	"payload": [
+		{           // Product JSON Entity
+		   "id" : 1,
+                   "code": "",
+                   "name": "",
+                   "packaging": "",
+                   "productType": {   // Product Type JSON Entity
+          
+                    },
+                   "shopCode": "",
+                   "createdat": "",
+                   "updatedat": ""
+	         }
+		 {},
+		 {},
+		{}
+	]
+        "page" : 1,   // Paging information, this might not be required as of now
+        "size" : 10,
+        "lastPage" : true
+}
+```
+**There will be no error case for this API, only generic 500 internal server error can occur**
+
+
 
 **Get Product details**
 
