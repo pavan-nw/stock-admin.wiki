@@ -65,7 +65,7 @@ Error Response
 }
 ```
 
-**Get Product**
+**Get All Product**
 
 Endpoint: `/products/`
 
@@ -104,7 +104,7 @@ Response Body
 ```
 **There will be no error case for this API, only generic 500 internal server error can occur**
 
-**Get all Products**
+**Get Product details**
 
 Endpoint: `/products/<productId>`
 
