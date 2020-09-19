@@ -12,9 +12,7 @@ RequestBody
 	"type":"product",
 	"product" : {
                    "name": "",
-                   "packaging": {
-          
-                    },
+                   "packaging": "",
                    "productType": {
           
                     },
@@ -144,16 +142,17 @@ HTTP Method: PUT
 HTTP Code: 200
 
 ```
+
+//Which all fields should be allowed to edit?
 {
 	"type":"product",
-	"product": {
+	"product" : {
                    "name": "",
-                   "packaging": {
-          
-                    },
+                   "packaging": "",
                    "productType": {
           
                     },
+                   "shopCode": "",
 	}
 }
 ```
