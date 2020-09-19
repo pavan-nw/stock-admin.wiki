@@ -100,7 +100,7 @@ Response Body
 
 **Get All Products of A Shop**
 
-Endpoint: `/products/{ShopId}`
+Endpoint: `/products/shops/{ShopId}`
 
 HTTP Method: GET   
 
