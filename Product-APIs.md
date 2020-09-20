@@ -238,29 +238,9 @@ Endpoint: `/products/<productId>`
 
 HTTP Method: DELETE   
 
-HTTP Code: 200
+HTTP Code: 200 OK
 
-Response:
-```
-{
-	"type":"product",
-        "status": "Success"
-	"payload":{
-		   "id" : 1,
-                   "code": "",
-                   "name": "",
-                   "packaging": {
-          
-                    },
-                   "productType": {
-          
-                    },
-                   "shopCode": "",
-                   "createdat": "",
-                   "updatedat": ""
-	    }
-	}
-```
+
 
 **Error Cases**
 
