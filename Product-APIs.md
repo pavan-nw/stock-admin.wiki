@@ -60,7 +60,7 @@ Error Response
 }
 ```
 
-**Get All Products/Get All Products of A Shop**
+**Get All Products / Get All Products of A Shop**
 
 Endpoint: `/products?shopCode=<shopCode>`
 
