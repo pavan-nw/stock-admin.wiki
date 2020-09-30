@@ -29,7 +29,7 @@ Response Body
 		   "type":"shop",
                    "name":"",
                    "location":"",
-	           "shopCode": ""
+	           "shopCode": "",
                    "createdat": "",
                    "updatedat": ""
 	}
@@ -71,7 +71,7 @@ Response Body
 		   "type":"shop", // Shop JSON Entity
                    "name":"",
                    "location":"",
-	           "shopCode": ""
+	           "shopCode": "",
                    "createdat": "",
                    "updatedat": ""
 	         },
@@ -105,7 +105,7 @@ HTTP Code: 200
 		   "type":"shop", // Shop JSON Entity
                    "name":"",
                    "location":"",
-	           "shopCode": ""
+	           "shopCode": "",
                    "createdat": "",
                    "updatedat": ""
 	         }
@@ -126,6 +126,7 @@ HTTP Code: 200
 {
 	"type":"shop", //Non Editable
 	"name":"",
+        "location":"",
 	"shopCode": ""
 }
 ```
@@ -141,7 +142,7 @@ Response Body:
 		   "type":"shop", // Shop JSON Entity
                    "name":"",
                    "location":"",
-	           "shopCode": ""
+	           "shopCode": "",
                    "createdat": "",
                    "updatedat": ""
 	         }
