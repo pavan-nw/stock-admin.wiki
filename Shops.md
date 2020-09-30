@@ -11,6 +11,7 @@ RequestBody
 {
 	"type":"shop",
         "name":"",
+        "location":"",
 	"shopCode": ""
 
 }
@@ -27,6 +28,7 @@ Response Body
 	"payload": {           // Shop JSON Entity
 		   "type":"shop",
                    "name":"",
+                   "location":"",
 	           "shopCode": ""
                    "createdat": "",
                    "updatedat": ""
@@ -68,6 +70,7 @@ Response Body
 		  { 
 		   "type":"shop", // Shop JSON Entity
                    "name":"",
+                   "location":"",
 	           "shopCode": ""
                    "createdat": "",
                    "updatedat": ""
@@ -101,6 +104,7 @@ HTTP Code: 200
 	"payload": { 
 		   "type":"shop", // Shop JSON Entity
                    "name":"",
+                   "location":"",
 	           "shopCode": ""
                    "createdat": "",
                    "updatedat": ""
@@ -136,6 +140,7 @@ Response Body:
 	"payload": { 
 		   "type":"shop", // Shop JSON Entity
                    "name":"",
+                   "location":"",
 	           "shopCode": ""
                    "createdat": "",
                    "updatedat": ""
