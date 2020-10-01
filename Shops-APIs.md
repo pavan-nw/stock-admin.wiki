@@ -1,4 +1,4 @@
-### APIs for Products 
+### APIs for Shps 
 
 **Create Shops**
 
@@ -9,11 +9,12 @@ HTTP Method: POST
 RequestBody
 ```
 {
-	"type":"shop",
-        "name":"",
-        "location":"",
-	"shopCode": ""
-
+	"type": "shop",
+	"payload": { 
+                   "name":"",
+                   "location":"",
+	           "shopCode": ""
+	         }
 }
 ```
 
@@ -23,10 +24,9 @@ HTTP code: 201
 Response Body
 ```
 {
-	"type": "product",
+	"type": "shop",
         "status": "Success",
 	"payload": {           // Shop JSON Entity
-		   "type":"shop",
                    "name":"",
                    "location":"",
 	           "shopCode": "",
@@ -44,16 +44,16 @@ Error Response
 ```
 {
 	"type": "error",
-        "status": "Failure"
+        "status": "Failure",
 	"payload": {
-	      "errorCode": 409
+	      "errorCode": 409,
               "errorMessage": "Shop already exists"
         }
 	
 }
 ```
 
-**Get All Products / Get All Shops**
+**Get All Shops **
 
 Endpoint: `/shops`
 
@@ -65,11 +65,10 @@ Response Body
 ```
 {
 	"type": "shops",
-        "status": "Success"
+        "status": "Success",
 	"payload": [
 		  { 
-		   "type":"shop", // Shop JSON Entity
-                   "name":"",
+                   "name":"",  // Shop JSON Entity
                    "location":"",
 	           "shopCode": "",
                    "createdat": "",
@@ -89,7 +88,7 @@ Response Body
 
 
 
-**Get Product details**
+**Get Shop details**
 
 Endpoint: `/shops/<shopId>`
 
@@ -99,11 +98,10 @@ HTTP Code: 200
 
 ```
 {
-	"type": "product",
+	"type": "shop",
         "status" : "Success"
 	"payload": { 
-		   "type":"shop", // Shop JSON Entity
-                   "name":"",
+                   "name":"", // Shop JSON Entity
                    "location":"",
 	           "shopCode": "",
                    "createdat": "",
@@ -123,12 +121,17 @@ HTTP Method: PUT
 HTTP Code: 200
 
 ```
+
 {
-	"type":"shop", //Non Editable
-	"name":"",
-        "location":"",
-	"shopCode": ""
+	"type": "shop",
+        "status" : "Success"
+	"payload": { 
+                   "name":"", 
+                   "location":"",
+	           "shopCode": "" //Non Editable         
+	         }
 }
+
 ```
 
 
@@ -136,7 +139,7 @@ Response Body:
 
 ```
 {
-	"type": "product",
+	"type": "shop",
         "status" : "Success"
 	"payload": { 
 		   "type":"shop", // Shop JSON Entity
@@ -157,10 +160,10 @@ Error Response
 ```
 {
 	"type": "error",
-        "status": "Failure"
+        "status": "Failure",
 	"payload": {
-	      "errorCode": 404
-              "errorMessage": "product dose not exist"
+	      "errorCode": 404,
+              "errorMessage": "Shop does not exists"
         }
 	
 }
@@ -184,10 +187,10 @@ Error Response
 ```
 {
 	"type": "error",
-        "status": "Failure"
+        "status": "Failure",
 	"payload": {
-	      "errorCode": 404
-              "errorMessage": "product dose not exist"
+	      "errorCode": 404,
+              "errorMessage": "Shop does not exists"
         }
 	
 }
