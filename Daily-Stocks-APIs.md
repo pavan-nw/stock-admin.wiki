@@ -1,6 +1,6 @@
 ### APIs for Daily Stocks 
 
-**Create Daily Stocks**
+**Create\Update Daily Stocks**
 
 Endpoint: `/daily-stocks`
 
@@ -19,8 +19,9 @@ RequestBody
 }
 ```
 
+If there is stock already with same product on same stockDate then it has update same documents else it has to create.
 
-HTTP code: 201
+HTTP code: 200
 
 Response Body
 ```
@@ -28,7 +29,9 @@ Response Body
 	"type": "daily-stock",
         "status": "Success",
 	"payload": {                  // DailyStock JSON Entity
-                   "productCode": "",
+                   "product": {
+                           // Product JSON Entity
+                    },
                    "stockDate": ""
                    "openingStocks": "",
 	           "closingStocks": "",
@@ -39,7 +42,7 @@ Response Body
 }
 ```
 
-**Get All Daily Stocks **
+**Get All Daily Stocks**
 
 Endpoint: `/daily-stocks`
 
@@ -54,7 +57,9 @@ Response Body
         "status": "Success",
 	"payload": [
 		  {           // DailyStock JSON Entity
-                    "productCode": "",
+                   "product": {
+                      // Product JSON Entity
+                    },
                    "stockDate": ""
                    "openingStocks": "",
 	           "closingStocks": "",
