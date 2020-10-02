@@ -1,4 +1,4 @@
-### APIs for Shps 
+### APIs for Shops 
 
 **Create Shops**
 
