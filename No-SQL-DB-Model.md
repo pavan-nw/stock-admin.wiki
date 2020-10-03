@@ -1,10 +1,8 @@
 ## Collections
 * users
-* productType
-* packaging
 * products
-* dailyStocks
-* shopProfile
+* stocks
+* shops
 
 ### users
 * id
@@ -14,38 +12,29 @@
 * createdat
 * updatedat
 
-### productType
-* id
-* name
-
-### packaging
-* id
-* unit
-
 ### products
 * id
 * code (temp)
 * name
-* packaging (embed)
-* prodctType (embed)
+* packaging
 * shopCode
-* createdat
-* updatedat
+* createdAt
+* updatedAt
 
-### dailyStocks
+### stocks
 * id
 * product
-* qtyIn
-* qtyOut
-* date
-* totalQty
-* createdate
-* updatedate
+* openingStock
+* closingStock
+* stockDate
+* totalStock
+* createdAt
+* updatedAt
 
-### shopProfile
+### shops
 * id
-* code
+* shopCode
 * name
 * location
-* createdate
-* updatedate
+* createdAt
+* updatedAt
