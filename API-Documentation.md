@@ -11,6 +11,8 @@ Content-type: application/json
 * [User and Login APIs](https://github.com/pavan-nw/stock-admin/wiki/User-APIs)
 
 * [Product APIs](https://github.com/pavan-nw/stock-admin/wiki/Product-APIs)
+* [Shop APIs](https://github.com/pavan-nw/stock-admin/wiki/Shops-APIs)
+* [Stock APIs](https://github.com/pavan-nw/stock-admin/wiki/Stocks-APIs)
 
 
 **Generic Response Template**
