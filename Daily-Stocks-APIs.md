@@ -46,6 +46,12 @@ Response Body
 
 Endpoint: `/daily-stocks`
 
+With Filters: `/daily-stocks?productCode=1&packaging=1kg&stockDate=03-10-2020`
+
+With Start Date and End Date Filters: `/daily-stocks?productCode=1&packaging=1kg&startDate=02-10-2020&endDate=03-10-2020`
+
+All query params are optional, and when `stockDate` is provided then `startDate` and `endDate` are ignored
+
 HTTP Method: GET   
 
 HTTP Code: 200
