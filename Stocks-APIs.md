@@ -1,6 +1,6 @@
 ### APIs for Daily Stocks 
 
-**Create\Update Daily Stocks**
+**Create\Update Stocks**
 
 Endpoint: `/stocks`
 
