@@ -2,14 +2,14 @@
 
 **Create\Update Daily Stocks**
 
-Endpoint: `/daily-stocks`
+Endpoint: `/stocks`
 
 HTTP Method: POST   
 
 RequestBody
 ```
 {
-	"type": "daily-stock",
+	"type": "stock",
 	"payload": { 
                    "productCode": "",
                    "stockDate": ""
@@ -26,7 +26,7 @@ HTTP code: 200
 Response Body
 ```
 {
-	"type": "daily-stock",
+	"type": "stock",
         "status": "Success",
 	"payload": {                  // DailyStock JSON Entity
                    "product": {
@@ -44,11 +44,11 @@ Response Body
 
 **Get All Daily Stocks**
 
-Endpoint: `/daily-stocks`
+Endpoint: `/stocks`
 
-With Filters: `/daily-stocks?productCode=1&packaging=1kg&stockDate=03-10-2020`
+With Filters: `/stocks?productCode=1&packaging=1kg&stockDate=03-10-2020`
 
-With Start Date and End Date Filters: `/daily-stocks?productCode=1&packaging=1kg&startDate=02-10-2020&endDate=03-10-2020`
+With Start Date and End Date Filters: `/stocks?productCode=1&packaging=1kg&startDate=02-10-2020&endDate=03-10-2020`
 
 All query params are optional, and when `stockDate` is provided then `startDate` and `endDate` are ignored
 
@@ -59,7 +59,7 @@ HTTP Code: 200
 Response Body
 ```
 {
-	"type": "daily-stocks",
+	"type": "stocks",
         "status": "Success",
 	"payload": [
 		  {           // DailyStock JSON Entity
