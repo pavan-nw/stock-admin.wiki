@@ -2,7 +2,7 @@
 
 **Domain**: hostname
 
-**BaseURL**: `/api/v1`
+**BaseURL**: `/api/`
 
 **API URL** = hostname + BaseURL + API Endpoint
 
