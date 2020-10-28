@@ -1,8 +1,42 @@
-### API for Users and Login
+### API for Users 
+
+**Sign-up**
+ 
+Endpoint: `/users/sign-up`
+ 
+HTTP Method:  `POST` 
+
+Request body
+```	
+{
+    "type": "user",
+    "applicationUser": {
+        "id":2,
+        "username": "<username>",
+        "password" : "<password>"
+    }
+}
+```
+
+HTTP Code: 200
+
+Response Body
+```
+{
+    "type": "user",
+    "status": "Success",
+    "payload": {
+        "id": <id>,
+        "username": "<userName>"
+    }
+}
+```
+    
+
 
 **Login**
  
-Endpoint: `/login`
+Endpoint: `/users/login`
  
 HTTP Method:  `POST` 
 
